@@ -9,6 +9,7 @@ Works across **Claude Code**, **OpenAI Codex**, **GitHub Copilot**, **OpenCode**
 | Skill | Purpose |
 |---|---|
 | [`product-launch-kit`](skills/product-launch-kit/SKILL.md) | End-to-end engineering workflow to turn any software repository (and optional website/docs) into a localized promotional video (`4:5` + `16:9`), cover art, `.srt`/`.vtt` captions, short video-first LinkedIn launch posts, and an optional responsive website `<video>` embed. |
+| [`repo-matrix`](skills/repo-matrix/SKILL.md) | Select local Git repositories and compare their hosting settings, rules, CI, security and community files in one English matrix with factual differences. |
 
 ## Install
 
