@@ -21,10 +21,13 @@ import argparse
 import json
 from pathlib import Path
 import re
+import shutil
 import sys
+import tempfile
 from typing import Any, Dict, List, Optional, Set
 
 SCRIPT_DIR = Path(__file__).resolve().parent
+sys.dont_write_bytecode = True
 if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
 
@@ -495,10 +498,16 @@ def validate_self(skill_architect_dir: Path, auto_install_scanner: bool = True) 
                 if ref_key not in linked_refs:
                     errors.append(f"Orphan reference in skill-architect: '{ref_key}' is not routed in SKILL.md.")
 
-    # 3. Static safety check of skill-architect's own scripts via NVIDIA SkillSpector + policy
+    # 3. Static safety check of skill-architect's own source scripts via NVIDIA SkillSpector + policy
     scripts_dir = root / "scripts"
     if scripts_dir.is_dir():
-        scan_res = scan_path(scripts_dir, auto_install=auto_install_scanner)
+        with tempfile.TemporaryDirectory(prefix="skill-architect-self-scan-") as tmp_scan_dir:
+            tmp_root = Path(tmp_scan_dir)
+            for rel_path, full_path in iter_relative_files(scripts_dir):
+                dest = tmp_root / rel_path
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(full_path, dest)
+            scan_res = scan_path(tmp_root, auto_install=auto_install_scanner)
         warnings.extend(scan_res.get("warnings") or [])
         if not scan_res["passed"]:
             for finding in scan_res["findings"]:
