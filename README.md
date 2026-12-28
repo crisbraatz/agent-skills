@@ -8,6 +8,7 @@ Each directory under `skills/` is a self-contained skill designed for progressiv
 
 | Skill | Description | Entrypoint |
 | :--- | :--- | :--- |
+| `brand-identity` | Creates, extends, refines, audits, maintains, and exports digital brand identities — covering discovery, naming, voice, logo design, typography, color, mascots, app icons, social graphics, optional motion, brand guides, and individual asset delivery. | [SKILL.md](skills/brand-identity/SKILL.md) |
 | `skill-architect` | Domain-agnostic meta-skill that researches, curates, statically security-scans (NVIDIA SkillSpector), bundles/composes, and updates unified, selectively-loaded skills from authoritative sources. | [SKILL.md](skills/skill-architect/SKILL.md) |
 
 ## Repository Structure

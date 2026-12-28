@@ -1,0 +1,1451 @@
+{
+  "schema_version": "1.0",
+  "generator": "skill-architect",
+  "skill_name": "brand-identity",
+  "description": "Creates, extends, refines, audits, maintains and exports digital brand identities. Use for brand discovery, naming, voice, logo design, typography, color, mascots, app icons, social graphics, optional motion, brand guides and individual asset delivery.",
+  "created_at": "2026-12-28T01:24:21Z",
+  "updated_at": "2026-12-28T01:26:17Z",
+  "coverage_areas": [
+    {
+      "id": "brief-discovery",
+      "title": "Brief Discovery",
+      "status": "covered",
+      "source_ids": [
+        "double-diamond",
+        "identity"
+      ],
+      "active_modules": [
+        "references/brief-discovery.md"
+      ]
+    },
+    {
+      "id": "brand-strategy",
+      "title": "Brand Strategy",
+      "status": "covered",
+      "source_ids": [
+        "double-diamond",
+        "identity",
+        "style-guide"
+      ],
+      "active_modules": [
+        "references/brand-strategy.md"
+      ]
+    },
+    {
+      "id": "naming-tagline",
+      "title": "Naming Tagline",
+      "status": "covered",
+      "source_ids": [
+        "identity",
+        "naming",
+        "taglines"
+      ],
+      "active_modules": [
+        "references/naming-tagline.md"
+      ]
+    },
+    {
+      "id": "brand-voice",
+      "title": "Brand Voice",
+      "status": "covered",
+      "source_ids": [
+        "identity",
+        "style-guide",
+        "taglines"
+      ],
+      "active_modules": [
+        "references/brand-voice.md"
+      ]
+    },
+    {
+      "id": "creative-direction",
+      "title": "Creative Direction",
+      "status": "covered",
+      "source_ids": [
+        "double-diamond",
+        "logos"
+      ],
+      "active_modules": [
+        "references/creative-direction.md"
+      ]
+    },
+    {
+      "id": "visual-references",
+      "title": "Visual References",
+      "status": "covered",
+      "source_ids": [
+        "character-sheet",
+        "characters",
+        "logos"
+      ],
+      "active_modules": [
+        "references/visual-references.md"
+      ]
+    },
+    {
+      "id": "creative-iteration",
+      "title": "Creative Iteration",
+      "status": "covered",
+      "source_ids": [
+        "character-sheet",
+        "double-diamond",
+        "versions"
+      ],
+      "active_modules": [
+        "references/creative-iteration.md"
+      ]
+    },
+    {
+      "id": "preview-approval",
+      "title": "Preview Approval",
+      "status": "covered",
+      "source_ids": [
+        "double-diamond",
+        "logos",
+        "versions"
+      ],
+      "active_modules": [
+        "references/preview-approval.md"
+      ]
+    },
+    {
+      "id": "logo-system",
+      "title": "Logo System",
+      "status": "covered",
+      "source_ids": [
+        "identity",
+        "logos",
+        "style-guide",
+        "svg"
+      ],
+      "active_modules": [
+        "references/logo-system.md"
+      ]
+    },
+    {
+      "id": "typography",
+      "title": "Typography",
+      "status": "covered",
+      "source_ids": [
+        "fonts",
+        "identity",
+        "ofl",
+        "style-guide"
+      ],
+      "active_modules": [
+        "references/typography.md"
+      ]
+    },
+    {
+      "id": "color-system",
+      "title": "Color System",
+      "status": "covered",
+      "source_ids": [
+        "identity",
+        "style-guide",
+        "tokens",
+        "wcag"
+      ],
+      "active_modules": [
+        "references/color-system.md"
+      ]
+    },
+    {
+      "id": "theme-variants",
+      "title": "Theme Variants",
+      "status": "covered",
+      "source_ids": [
+        "logos",
+        "style-guide",
+        "tokens",
+        "wcag"
+      ],
+      "active_modules": [
+        "references/theme-variants.md"
+      ]
+    },
+    {
+      "id": "visual-accessibility",
+      "title": "Visual Accessibility",
+      "status": "covered",
+      "source_ids": [
+        "icons",
+        "wcag"
+      ],
+      "active_modules": [
+        "references/visual-accessibility.md"
+      ]
+    },
+    {
+      "id": "illustration-mascot",
+      "title": "Illustration Mascot",
+      "status": "covered",
+      "source_ids": [
+        "character-sheet",
+        "characters"
+      ],
+      "active_modules": [
+        "references/illustration-mascot.md"
+      ]
+    },
+    {
+      "id": "graphic-language",
+      "title": "Graphic Language",
+      "status": "covered",
+      "source_ids": [
+        "characters",
+        "icons",
+        "logos",
+        "style-guide"
+      ],
+      "active_modules": [
+        "references/graphic-language.md"
+      ]
+    },
+    {
+      "id": "favicon-app-icons",
+      "title": "Favicon App Icons",
+      "status": "covered",
+      "source_ids": [
+        "favicon",
+        "manifest",
+        "png",
+        "svg"
+      ],
+      "active_modules": [
+        "references/favicon-app-icons.md"
+      ]
+    },
+    {
+      "id": "social-assets",
+      "title": "Social Assets",
+      "status": "covered",
+      "source_ids": [
+        "opengraph",
+        "social"
+      ],
+      "active_modules": [
+        "references/social-assets.md"
+      ]
+    },
+    {
+      "id": "brand-applications",
+      "title": "Brand Applications",
+      "status": "covered",
+      "source_ids": [
+        "icons",
+        "identity",
+        "logos",
+        "social",
+        "wcag"
+      ],
+      "active_modules": [
+        "references/brand-applications.md"
+      ]
+    },
+    {
+      "id": "production-formats",
+      "title": "Production Formats",
+      "status": "covered",
+      "source_ids": [
+        "logos",
+        "manifest",
+        "png",
+        "svg"
+      ],
+      "active_modules": [
+        "references/production-formats.md"
+      ]
+    },
+    {
+      "id": "brand-guidelines",
+      "title": "Brand Guidelines",
+      "status": "covered",
+      "source_ids": [
+        "style-guide"
+      ],
+      "active_modules": [
+        "references/brand-guidelines.md"
+      ]
+    },
+    {
+      "id": "interactive-guide",
+      "title": "Interactive Guide",
+      "status": "covered",
+      "source_ids": [
+        "fonts",
+        "links",
+        "style-guide",
+        "wcag"
+      ],
+      "active_modules": [
+        "references/interactive-guide.md"
+      ]
+    },
+    {
+      "id": "asset-management",
+      "title": "Asset Management",
+      "status": "covered",
+      "source_ids": [
+        "identity",
+        "versions"
+      ],
+      "active_modules": [
+        "references/asset-management.md"
+      ]
+    },
+    {
+      "id": "asset-validation",
+      "title": "Asset Validation",
+      "status": "covered",
+      "source_ids": [
+        "character-sheet",
+        "fonts",
+        "logos",
+        "png",
+        "svg",
+        "wcag"
+      ],
+      "active_modules": [
+        "references/asset-validation.md"
+      ]
+    },
+    {
+      "id": "digital-delivery",
+      "title": "Digital Delivery",
+      "status": "covered",
+      "source_ids": [
+        "identity",
+        "links",
+        "ofl",
+        "style-guide",
+        "versions"
+      ],
+      "active_modules": [
+        "references/digital-delivery.md"
+      ]
+    },
+    {
+      "id": "motion-branding",
+      "title": "Motion Branding",
+      "status": "covered",
+      "source_ids": [
+        "animation",
+        "apple-motion",
+        "wcag"
+      ],
+      "active_modules": [
+        "references/motion-branding.md"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "animation",
+      "kind": "official_documentation",
+      "title": "CSS Animations Level 1",
+      "criterion": 4,
+      "authority": {
+        "organization": "W3C",
+        "role": "Primary publisher"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://www.w3.org/TR/css-animations-1/",
+          "summary": "W3C directly documents keyframes, animation timing and iteration in CSS."
+        }
+      ],
+      "canonical_urls": [
+        "https://www.w3.org/TR/css-animations-1/"
+      ],
+      "snapshot_path": "upstream/animation",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T01:25:56Z",
+      "covered_areas": [
+        "motion-branding"
+      ],
+      "active_modules": [
+        "references/motion-branding.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "6b56a036301647c4916d40951613e59b72c256df00191251a67e1440928b7324",
+          "bytes": 42468
+        }
+      },
+      "source_ref": "Mon, 27 Feb 2023 17:40:55 GMT",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "apple-motion",
+      "kind": "official_documentation",
+      "title": "Human Interface Guidelines Motion",
+      "criterion": 4,
+      "authority": {
+        "organization": "Apple",
+        "role": "Primary publisher"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/motion.md",
+          "summary": "Apple directly documents purposeful motion and accessible feedback on Apple platforms."
+        }
+      ],
+      "canonical_urls": [
+        "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/motion.md"
+      ],
+      "snapshot_path": "upstream/apple-motion",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T01:25:57Z",
+      "covered_areas": [
+        "motion-branding"
+      ],
+      "active_modules": [
+        "references/motion-branding.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "1f39f5817c06753ab5b46b3ec8df6e6ceb996828a42bc6dba0da949802d75fc8",
+          "bytes": 9533
+        }
+      },
+      "source_ref": "\"25fc-6593cff508301\"",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "character-sheet",
+      "kind": "official_documentation",
+      "title": "Character Design Sheets",
+      "criterion": 2,
+      "authority": {
+        "organization": "Adobe",
+        "role": "Reference company"
+      },
+      "proof": [
+        {
+          "type": "reference_company_evidence",
+          "url": "https://www.gov.uk/government/news/adobe-figma-deal-could-harm-uk-digital-design-sector",
+          "summary": "The UK CMA identifies Adobe Photoshop and Illustrator as leading tools for visual design. This Adobe design guide addresses reference views and consistent poses."
+        }
+      ],
+      "canonical_urls": [
+        "https://www.adobe.com/uk/products/firefly/discover/character-design-sheet.html"
+      ],
+      "snapshot_path": "upstream/character-sheet",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T01:24:34Z",
+      "covered_areas": [
+        "visual-references",
+        "creative-iteration",
+        "illustration-mascot",
+        "asset-validation"
+      ],
+      "active_modules": [
+        "references/visual-references.md",
+        "references/creative-iteration.md",
+        "references/illustration-mascot.md",
+        "references/asset-validation.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "5a48859b29adee448373ed401f735b31b681e25e868bdedd9417989b31aafc5d",
+          "bytes": 14727
+        }
+      },
+      "source_ref": "Thu, 24 Dec 2026 06:49:54 GMT",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "characters",
+      "kind": "official_documentation",
+      "title": "Character Design",
+      "criterion": 2,
+      "authority": {
+        "organization": "Adobe",
+        "role": "Reference company"
+      },
+      "proof": [
+        {
+          "type": "reference_company_evidence",
+          "url": "https://www.gov.uk/government/news/adobe-figma-deal-could-harm-uk-digital-design-sector",
+          "summary": "The UK CMA identifies Adobe Photoshop and Illustrator as leading tools for visual design. This Adobe design guide addresses recognizable shapes, proportions and expressions."
+        }
+      ],
+      "canonical_urls": [
+        "https://www.adobe.com/uk/products/firefly/discover/character-design.html"
+      ],
+      "snapshot_path": "upstream/characters",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T01:24:32Z",
+      "covered_areas": [
+        "visual-references",
+        "illustration-mascot",
+        "graphic-language"
+      ],
+      "active_modules": [
+        "references/visual-references.md",
+        "references/illustration-mascot.md",
+        "references/graphic-language.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "af5a4ccbf3526e869cfa9717b5fce239365ceec56f62a453e88a536c8caa3b95",
+          "bytes": 15604
+        }
+      },
+      "source_ref": "Thu, 24 Dec 2026 06:49:54 GMT",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "double-diamond",
+      "kind": "official_documentation",
+      "title": "Framework for Innovation",
+      "criterion": 4,
+      "authority": {
+        "organization": "Design Council",
+        "role": "Primary publisher"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://www.designcouncil.org.uk/resources/framework-for-innovation/",
+          "summary": "Design Council directly documents the Double Diamond phases and iteration through small trials."
+        }
+      ],
+      "canonical_urls": [
+        "https://www.designcouncil.org.uk/resources/framework-for-innovation/"
+      ],
+      "snapshot_path": "upstream/double-diamond",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T01:24:22Z",
+      "covered_areas": [
+        "brief-discovery",
+        "brand-strategy",
+        "creative-direction",
+        "creative-iteration",
+        "preview-approval"
+      ],
+      "active_modules": [
+        "references/brief-discovery.md",
+        "references/brand-strategy.md",
+        "references/creative-direction.md",
+        "references/creative-iteration.md",
+        "references/preview-approval.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "6afbc9680e8365046fad1473dd2786f7b0aae2184b1f8bdc9cf6dcbbc352c930",
+          "bytes": 5807
+        }
+      },
+      "source_ref": "sha256:6afbc9680e836504",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "favicon",
+      "kind": "official_documentation",
+      "title": "Favicon in Search",
+      "criterion": 4,
+      "authority": {
+        "organization": "Google Search Central",
+        "role": "Primary publisher"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://developers.google.com/search/docs/appearance/favicon-in-search",
+          "summary": "Google Search Central directly documents Google Search favicon eligibility and sizing guidance."
+        }
+      ],
+      "canonical_urls": [
+        "https://developers.google.com/search/docs/appearance/favicon-in-search"
+      ],
+      "snapshot_path": "upstream/favicon",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T01:25:58Z",
+      "covered_areas": [
+        "favicon-app-icons"
+      ],
+      "active_modules": [
+        "references/favicon-app-icons.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "ca270d18c74c04326df1efc62aea6536c744d71cffcc831327577cb0f79e2d6c",
+          "bytes": 4040
+        }
+      },
+      "source_ref": "Tue, 27 Oct 2026 12:49:28 GMT",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "fonts",
+      "kind": "official_documentation",
+      "title": "CSS Fonts Level 4",
+      "criterion": 4,
+      "authority": {
+        "organization": "W3C",
+        "role": "Primary publisher"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://www.w3.org/TR/css-fonts-4/",
+          "summary": "W3C directly documents font selection, weights and downloadable font faces in CSS."
+        }
+      ],
+      "canonical_urls": [
+        "https://www.w3.org/TR/css-fonts-4/"
+      ],
+      "snapshot_path": "upstream/fonts",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T01:24:56Z",
+      "covered_areas": [
+        "typography",
+        "interactive-guide",
+        "asset-validation"
+      ],
+      "active_modules": [
+        "references/typography.md",
+        "references/interactive-guide.md",
+        "references/asset-validation.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "26889b6c23b06e83f8301ad6109d323e85b56d537ebd0a1e24b5fa0b0613250b",
+          "bytes": 308644
+        }
+      },
+      "source_ref": "Thu, 03 Dec 2026 22:26:03 GMT",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "icons",
+      "kind": "official_documentation",
+      "title": "USWDS Icon Component",
+      "criterion": 4,
+      "authority": {
+        "organization": "US General Services Administration",
+        "role": "Primary publisher"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://designsystem.digital.gov/components/icon/",
+          "summary": "US General Services Administration directly documents the USWDS icon component and accessible icon usage."
+        }
+      ],
+      "canonical_urls": [
+        "https://designsystem.digital.gov/components/icon/"
+      ],
+      "snapshot_path": "upstream/icons",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T01:25:53Z",
+      "covered_areas": [
+        "visual-accessibility",
+        "graphic-language",
+        "brand-applications"
+      ],
+      "active_modules": [
+        "references/visual-accessibility.md",
+        "references/graphic-language.md",
+        "references/brand-applications.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "d4c198e5ba105856c7f67786436c6410743034828c6fbe20f07374e31f5f2e74",
+          "bytes": 541871
+        }
+      },
+      "source_ref": "W/\"2b34d842680f5d9c8ac6dc5a6e7fe07d\"",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "identity",
+      "kind": "official_documentation",
+      "title": "Brand Identity",
+      "criterion": 2,
+      "authority": {
+        "organization": "Adobe",
+        "role": "Reference company"
+      },
+      "proof": [
+        {
+          "type": "reference_company_evidence",
+          "url": "https://www.gov.uk/government/news/adobe-figma-deal-could-harm-uk-digital-design-sector",
+          "summary": "The UK CMA identifies Adobe Photoshop and Illustrator as leading tools for visual design. This Adobe design guide addresses positioning, voice and sharing identity assets."
+        }
+      ],
+      "canonical_urls": [
+        "https://www.adobe.com/creativecloud/business/teams/resources/how-to/brand-identity.html"
+      ],
+      "snapshot_path": "upstream/identity",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T01:24:24Z",
+      "covered_areas": [
+        "brief-discovery",
+        "brand-strategy",
+        "naming-tagline",
+        "brand-voice",
+        "logo-system",
+        "typography",
+        "color-system",
+        "brand-applications",
+        "asset-management",
+        "digital-delivery"
+      ],
+      "active_modules": [
+        "references/brief-discovery.md",
+        "references/brand-strategy.md",
+        "references/naming-tagline.md",
+        "references/brand-voice.md",
+        "references/logo-system.md",
+        "references/typography.md",
+        "references/color-system.md",
+        "references/brand-applications.md",
+        "references/asset-management.md",
+        "references/digital-delivery.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "23f91f2cbe331b298beac4b1196599cf79b5771734b95e36b86b3b69c51797aa",
+          "bytes": 7927
+        }
+      },
+      "source_ref": "Thu, 24 Dec 2026 06:49:54 GMT",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "links",
+      "kind": "official_documentation",
+      "title": "HTML Links",
+      "criterion": 4,
+      "authority": {
+        "organization": "WHATWG",
+        "role": "Primary publisher"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://html.spec.whatwg.org/multipage/links.html",
+          "summary": "WHATWG directly documents link targets and download behavior in HTML."
+        }
+      ],
+      "canonical_urls": [
+        "https://html.spec.whatwg.org/multipage/links.html"
+      ],
+      "snapshot_path": "upstream/links",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T01:26:16Z",
+      "covered_areas": [
+        "interactive-guide",
+        "digital-delivery"
+      ],
+      "active_modules": [
+        "references/interactive-guide.md",
+        "references/digital-delivery.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "420976e2297dd29a6f239f75ff48062ffb876ddf57c214bf8108f6fc89f435dd",
+          "bytes": 107516
+        }
+      },
+      "source_ref": "\"6b297ca0-5cb08\"",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "logos",
+      "kind": "official_documentation",
+      "title": "Logo Design",
+      "criterion": 2,
+      "authority": {
+        "organization": "Adobe",
+        "role": "Reference company"
+      },
+      "proof": [
+        {
+          "type": "reference_company_evidence",
+          "url": "https://www.gov.uk/government/news/adobe-figma-deal-could-harm-uk-digital-design-sector",
+          "summary": "The UK CMA identifies Adobe Photoshop and Illustrator as leading tools for visual design. This Adobe design guide addresses mark selection, sketching and scale testing."
+        }
+      ],
+      "canonical_urls": [
+        "https://www.adobe.com/express/learn/blog/how-to-design-a-logo"
+      ],
+      "snapshot_path": "upstream/logos",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T01:24:30Z",
+      "covered_areas": [
+        "creative-direction",
+        "visual-references",
+        "preview-approval",
+        "logo-system",
+        "theme-variants",
+        "graphic-language",
+        "brand-applications",
+        "production-formats",
+        "asset-validation"
+      ],
+      "active_modules": [
+        "references/creative-direction.md",
+        "references/visual-references.md",
+        "references/preview-approval.md",
+        "references/logo-system.md",
+        "references/theme-variants.md",
+        "references/graphic-language.md",
+        "references/brand-applications.md",
+        "references/production-formats.md",
+        "references/asset-validation.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "c408f2e3b05c5b71a94994f73a6ad3d860b30ee892ecfc7cca5579dc1192ee65",
+          "bytes": 28542
+        }
+      },
+      "source_ref": "Tue, 15 Dec 2026 21:39:36 GMT",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "manifest",
+      "kind": "official_documentation",
+      "title": "Web Application Manifest",
+      "criterion": 4,
+      "authority": {
+        "organization": "W3C",
+        "role": "Primary publisher"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://www.w3.org/TR/appmanifest/",
+          "summary": "W3C directly documents web app icons, maskable purpose and safe zones."
+        }
+      ],
+      "canonical_urls": [
+        "https://www.w3.org/TR/appmanifest/"
+      ],
+      "snapshot_path": "upstream/manifest",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T01:26:06Z",
+      "covered_areas": [
+        "favicon-app-icons",
+        "production-formats"
+      ],
+      "active_modules": [
+        "references/favicon-app-icons.md",
+        "references/production-formats.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "b3f888790c1bb20de58e470ed68ddcde95f1af4f89437217c0e5da71a2e0c47b",
+          "bytes": 122947
+        }
+      },
+      "source_ref": "Fri, 04 Dec 2026 15:36:01 GMT",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "naming",
+      "kind": "official_documentation",
+      "title": "Business Naming",
+      "criterion": 2,
+      "authority": {
+        "organization": "Adobe",
+        "role": "Reference company"
+      },
+      "proof": [
+        {
+          "type": "reference_company_evidence",
+          "url": "https://www.gov.uk/government/news/adobe-figma-deal-could-harm-uk-digital-design-sector",
+          "summary": "The UK CMA identifies Adobe Photoshop and Illustrator as leading tools for visual design. This Adobe design guide addresses criteria and creative exercises for choosing a business name."
+        }
+      ],
+      "canonical_urls": [
+        "https://www.adobe.com/uk/express/discover/how-to/come-up-with-a-business-name"
+      ],
+      "snapshot_path": "upstream/naming",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T01:24:25Z",
+      "covered_areas": [
+        "naming-tagline"
+      ],
+      "active_modules": [
+        "references/naming-tagline.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "e89cf6c704ee14a5907bcedb0b3bd72d1002619188f4cd10eae2a065f201c327",
+          "bytes": 12542
+        }
+      },
+      "source_ref": "Tue, 15 Dec 2026 21:39:36 GMT",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "ofl",
+      "kind": "official_documentation",
+      "title": "Open Font License FAQ",
+      "criterion": 4,
+      "authority": {
+        "organization": "SIL",
+        "role": "Primary publisher"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://openfontlicense.org/ofl-faq/",
+          "summary": "SIL directly documents embedding and redistribution under the Open Font License."
+        }
+      ],
+      "canonical_urls": [
+        "https://openfontlicense.org/ofl-faq/"
+      ],
+      "snapshot_path": "upstream/ofl",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T01:25:01Z",
+      "covered_areas": [
+        "typography",
+        "digital-delivery"
+      ],
+      "active_modules": [
+        "references/typography.md",
+        "references/digital-delivery.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "88a93eaa3d22245ead5b69b31f34d0791e906e3d547c465aff6dfa4ea2a27150",
+          "bytes": 63479
+        }
+      },
+      "source_ref": "Mon, 09 Nov 2026 20:45:58 GMT",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "opengraph",
+      "kind": "official_documentation",
+      "title": "Open Graph Metadata",
+      "criterion": 4,
+      "authority": {
+        "organization": "Open Graph Protocol",
+        "role": "Primary publisher"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://ogp.me/",
+          "summary": "Open Graph Protocol directly documents social preview image metadata and alternative descriptions."
+        }
+      ],
+      "canonical_urls": [
+        "https://ogp.me/"
+      ],
+      "snapshot_path": "upstream/opengraph",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T01:26:07Z",
+      "covered_areas": [
+        "social-assets"
+      ],
+      "active_modules": [
+        "references/social-assets.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "818538c1f4cc9adaf6133e09bf710efcc20f011d8db7876d8b1e4b4ff7ed296c",
+          "bytes": 13423
+        }
+      },
+      "source_ref": "\"6ae23eef-5a5a\"",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "png",
+      "kind": "official_documentation",
+      "title": "Portable Network Graphics Third Edition",
+      "criterion": 4,
+      "authority": {
+        "organization": "W3C",
+        "role": "Primary publisher"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://www.w3.org/TR/png-3/",
+          "summary": "W3C directly documents PNG image structure, alpha and color information."
+        }
+      ],
+      "canonical_urls": [
+        "https://www.w3.org/TR/png-3/"
+      ],
+      "snapshot_path": "upstream/png",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T01:25:36Z",
+      "covered_areas": [
+        "favicon-app-icons",
+        "production-formats",
+        "asset-validation"
+      ],
+      "active_modules": [
+        "references/favicon-app-icons.md",
+        "references/production-formats.md",
+        "references/asset-validation.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "46de797e95f73cf7bffccc5c524251c4a242fb9d72c45d0d13d138814ad59b4b",
+          "bytes": 241463
+        }
+      },
+      "source_ref": "Thu, 12 Jun 2025 00:39:48 GMT",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "social",
+      "kind": "official_documentation",
+      "title": "Social Media Graphics",
+      "criterion": 2,
+      "authority": {
+        "organization": "Adobe",
+        "role": "Reference company"
+      },
+      "proof": [
+        {
+          "type": "reference_company_evidence",
+          "url": "https://www.gov.uk/government/news/adobe-figma-deal-could-harm-uk-digital-design-sector",
+          "summary": "The UK CMA identifies Adobe Photoshop and Illustrator as leading tools for visual design. This Adobe design guide addresses message hierarchy and adapting artwork for social surfaces."
+        }
+      ],
+      "canonical_urls": [
+        "https://www.adobe.com/express/learn/blog/design-tips-for-social-media-graphics"
+      ],
+      "snapshot_path": "upstream/social",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T01:24:36Z",
+      "covered_areas": [
+        "social-assets",
+        "brand-applications"
+      ],
+      "active_modules": [
+        "references/social-assets.md",
+        "references/brand-applications.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "cf24206fe945cb6c0c54a129649cd4285ee27e6421c088aebe16fcc8133cf0b1",
+          "bytes": 12037
+        }
+      },
+      "source_ref": "Tue, 15 Dec 2026 21:39:36 GMT",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "style-guide",
+      "kind": "official_documentation",
+      "title": "Style Guide",
+      "criterion": 2,
+      "authority": {
+        "organization": "Adobe",
+        "role": "Reference company"
+      },
+      "proof": [
+        {
+          "type": "reference_company_evidence",
+          "url": "https://www.gov.uk/government/news/adobe-figma-deal-could-harm-uk-digital-design-sector",
+          "summary": "The UK CMA identifies Adobe Photoshop and Illustrator as leading tools for visual design. This Adobe design guide addresses consistent typography, logo treatments and editorial voice."
+        }
+      ],
+      "canonical_urls": [
+        "https://www.adobe.com/express/learn/blog/style-guide"
+      ],
+      "snapshot_path": "upstream/style-guide",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T01:24:35Z",
+      "covered_areas": [
+        "brand-strategy",
+        "brand-voice",
+        "logo-system",
+        "typography",
+        "color-system",
+        "theme-variants",
+        "graphic-language",
+        "brand-guidelines",
+        "interactive-guide",
+        "digital-delivery"
+      ],
+      "active_modules": [
+        "references/brand-strategy.md",
+        "references/brand-voice.md",
+        "references/logo-system.md",
+        "references/typography.md",
+        "references/color-system.md",
+        "references/theme-variants.md",
+        "references/graphic-language.md",
+        "references/brand-guidelines.md",
+        "references/interactive-guide.md",
+        "references/digital-delivery.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "c1944f81250204cb2cb694d5229c9ced74d3c9f4fc5601df20eb1c325cc828d9",
+          "bytes": 11114
+        }
+      },
+      "source_ref": "Tue, 15 Dec 2026 21:39:36 GMT",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "svg",
+      "kind": "official_documentation",
+      "title": "SVG Coordinate Systems",
+      "criterion": 4,
+      "authority": {
+        "organization": "W3C",
+        "role": "Primary publisher"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://www.w3.org/TR/SVG2/coords.html",
+          "summary": "W3C directly documents SVG viewBox transforms and aspect ratio handling."
+        }
+      ],
+      "canonical_urls": [
+        "https://www.w3.org/TR/SVG2/coords.html"
+      ],
+      "snapshot_path": "upstream/svg",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T01:25:14Z",
+      "covered_areas": [
+        "logo-system",
+        "favicon-app-icons",
+        "production-formats",
+        "asset-validation"
+      ],
+      "active_modules": [
+        "references/logo-system.md",
+        "references/favicon-app-icons.md",
+        "references/production-formats.md",
+        "references/asset-validation.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "3eeecf88a468fbcfabc1c2e123f19eb7820c8106e7d54e80c1d35e0337d920eb",
+          "bytes": 81876
+        }
+      },
+      "source_ref": "Fri, 02 Oct 2026 12:55:31 GMT",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "taglines",
+      "kind": "official_documentation",
+      "title": "Slogans and Taglines",
+      "criterion": 2,
+      "authority": {
+        "organization": "Adobe",
+        "role": "Reference company"
+      },
+      "proof": [
+        {
+          "type": "reference_company_evidence",
+          "url": "https://www.gov.uk/government/news/adobe-figma-deal-could-harm-uk-digital-design-sector",
+          "summary": "The UK CMA identifies Adobe Photoshop and Illustrator as leading tools for visual design. This Adobe design guide addresses the roles of enduring taglines and campaign slogans."
+        }
+      ],
+      "canonical_urls": [
+        "https://www.adobe.com/express/learn/blog/30-companies-with-famous-brand-slogans-taglines"
+      ],
+      "snapshot_path": "upstream/taglines",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T01:24:28Z",
+      "covered_areas": [
+        "naming-tagline",
+        "brand-voice"
+      ],
+      "active_modules": [
+        "references/naming-tagline.md",
+        "references/brand-voice.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "44ed888cbd297e12b0540bd3eb21c3f0153ea06ecd64ca6392f2283b4235627e",
+          "bytes": 23454
+        }
+      },
+      "source_ref": "Tue, 15 Dec 2026 21:39:36 GMT",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "tokens",
+      "kind": "official_documentation",
+      "title": "Design Tokens Resolver Module",
+      "criterion": 4,
+      "authority": {
+        "organization": "Design Tokens Community Group",
+        "role": "Primary publisher"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://www.designtokens.org/tr/2025.10/resolver/",
+          "summary": "Design Tokens Community Group directly documents context-dependent token resolution and theme permutations."
+        }
+      ],
+      "canonical_urls": [
+        "https://www.designtokens.org/tr/2025.10/resolver/"
+      ],
+      "snapshot_path": "upstream/tokens",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T01:25:03Z",
+      "covered_areas": [
+        "color-system",
+        "theme-variants"
+      ],
+      "active_modules": [
+        "references/color-system.md",
+        "references/theme-variants.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "1178464888edcda18e985a3a6bf2f48ff2ccc4581648bcf1787757df9905710d",
+          "bytes": 18633
+        }
+      },
+      "source_ref": "\"0026d6ae6c00927c9b0d95371801e5a7-ssl\"",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "versions",
+      "kind": "official_documentation",
+      "title": "AEM Asset Versions",
+      "criterion": 4,
+      "authority": {
+        "organization": "Adobe",
+        "role": "Primary publisher"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://experienceleague.adobe.com/en/docs/experience-manager-learn/assets/collaboration/versions",
+          "summary": "Adobe directly documents version labels, comparisons and restoration in AEM Assets."
+        }
+      ],
+      "canonical_urls": [
+        "https://experienceleague.adobe.com/en/docs/experience-manager-learn/assets/collaboration/versions"
+      ],
+      "snapshot_path": "upstream/versions",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T01:26:17Z",
+      "covered_areas": [
+        "creative-iteration",
+        "preview-approval",
+        "asset-management",
+        "digital-delivery"
+      ],
+      "active_modules": [
+        "references/creative-iteration.md",
+        "references/preview-approval.md",
+        "references/asset-management.md",
+        "references/digital-delivery.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "91495ada09e6f85b478695df3fed89463ced962ae97f1e42ae493ccaa2290f21",
+          "bytes": 1293
+        }
+      },
+      "source_ref": "Tue, 15 Dec 2026 14:57:13 GMT",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "wcag",
+      "kind": "official_documentation",
+      "title": "Web Content Accessibility Guidelines 2.2",
+      "criterion": 4,
+      "authority": {
+        "organization": "W3C",
+        "role": "Primary publisher"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://www.w3.org/TR/WCAG22/",
+          "summary": "W3C directly documents text and component contrast, language and motion accessibility."
+        }
+      ],
+      "canonical_urls": [
+        "https://www.w3.org/TR/WCAG22/"
+      ],
+      "snapshot_path": "upstream/wcag",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T01:25:09Z",
+      "covered_areas": [
+        "color-system",
+        "theme-variants",
+        "visual-accessibility",
+        "brand-applications",
+        "interactive-guide",
+        "asset-validation",
+        "motion-branding"
+      ],
+      "active_modules": [
+        "references/color-system.md",
+        "references/theme-variants.md",
+        "references/visual-accessibility.md",
+        "references/brand-applications.md",
+        "references/interactive-guide.md",
+        "references/asset-validation.md",
+        "references/motion-branding.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "c97bbc2aa2bbc848e575870b07ae678684ef6aa578689920474b9b33a4a7f000",
+          "bytes": 146707
+        }
+      },
+      "source_ref": "Thu, 12 Dec 2024 10:36:22 GMT",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    }
+  ]
+}

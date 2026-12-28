@@ -1,0 +1,49 @@
+DocumentationAEMAEM Assets Tutorials
+
+# Versions versions
+
+Last update: September 22, 2026
+
+- Applies to:
+
+- Experience Manager as a Cloud Service
+
+- Topics:
+
+- Asset Management
+
+CREATED FOR:
+
+- Beginner
+
+- User
+
+Mistakes happen: someone overwrites a file, or edits metadata that turns out to be wrong. AEM keeps a full history of every asset, including the file itself, its renditions, and its metadata. You can compare any two versions, or restore an earlier one, so a mistake never costs you the original work.
+
+Assets view
+
+In the Assets view, open an asset’s Versions panel to create a new version, switch between versions, or select an earlier one and make it the latest.
+
+embed
+
+https://video.tv.adobe.com/v/3502567/?learn=on&enablevpops
+
+video-transcript
+
+https://video.tv.adobe.com/vc/3502567/eng.json
+
+Admin view
+
+In the Admin view, AEM creates a new version automatically when you re-upload a file or edit metadata. You can also create a version manually, with a label and description. Compare any version against the current one, or revert to an earlier version to make it current again.
+
+embed
+
+https://video.tv.adobe.com/v/32052?quality=12&learn=on
+
+video-transcript
+
+https://video.tv.adobe.com/vc/32052/eng.json
+
+recommendation-more-help
+
+experience-manager-learn-help-assets

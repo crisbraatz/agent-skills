@@ -1,0 +1,205 @@
+- Home
+
+- Adobe Firefly
+
+con-block-row-bgcolor
+
+#01122C
+
+CHARACTER DESIGN
+
+# Character design: a beginner’s guide to creating memorable characters.
+
+Character design is the process of deciding how a character looks, so that its personality comes across at a glance. This guide covers the principles behind memorable characters, a step-by-step way to design your own and where character design jobs can lead.
+
+Explore Adobe Firefly | Explore Adobe Firefly
+
+## What is character design?
+
+Character design is the work of creating a character’s visual identity: its shape, proportions, costume, colours and expressions, chosen so that people understand who the character is before it says a word. It’s used wherever a character has to appear more than once and be recognised every time, from animated films and video games to comics, children’s books, advertising and brand mascots.
+
+The discipline sits close to illustration and concept art, but it’s a different job. An illustration is usually a finished image that captures one moment, while a character design is a set of decisions that other artists will reuse in hundreds of drawings, scenes or animated frames. Concept art comes earlier and explores lots of possible directions quickly. The designer then takes the direction that’s been chosen and refines it until it can be drawn the same way every time. Our guide to character concept art looks at that exploratory stage in more detail.
+
+### What character design involves.
+
+A character designer turns a written brief into a set of visual answers. How tall is the character next to the others? Which shape dominates the body? What does it wear, and why? Which colours belong to it alone? How does its face change when it’s angry, tired or delighted? Each answer has to suit the story, the audience and the medium, whether that’s a children’s series, a mobile game or a comic.
+
+The work usually ends with reference material rather than a single picture: views of the character from several angles, a set of expressions and poses, colour notes and sometimes a short list of details that must never change. These references let a whole team draw the same character consistently, sometimes for years.
+
+## What makes a good character design.
+
+A good character design is easy to recognise, shows personality at a glance and can be drawn again and again without losing its identity. Most character design tips come down to three principles: clear shapes, purposeful exaggeration and careful use of colour and costume.
+
+### Shapes that are easy to recognise.
+
+A strong character can be recognised from its outline alone, even at a distance or at a very small size. So designers block in a few large, distinct shapes before they add any detail, and they make sure that two characters in the same cast never share the same outline. To check a pose, try the silhouette test in our guide to drawing chibi characters. The idea that particular shapes suggest particular traits is called shape language, and it’s worth learning early.
+
+### Proportion and exaggeration.
+
+Proportion is where personality becomes visible. A designer decides how big the head is compared with the body, how long the legs are and how wide the shoulders sit, then pushes one or two of those measurements further than real life. Oversized hands can suggest someone practical or clumsy, while long legs and a small body can suggest speed. Exaggerate on purpose and sparingly: if every feature is pushed, none of them stands out. Our caricature guide explains how caricaturists choose which features to exaggerate on real faces, and the same thinking applies to invented characters.
+
+### Colour and costume details.
+
+Colour and costume confirm what the shapes have already suggested. A limited palette is easier to recognise and to reproduce. Some designers borrow the 60-30-10 rule from interior design: a main colour covers about 60 per cent of the character, a second colour about 30 per cent and an accent the last 10 per cent. The accent often goes on the detail you want people to notice first.
+
+Costume works the same way. Every item should say something about the character’s job, history or habits, such as a patched coat, a tool belt or a badge from a place they once worked. If a detail says nothing about the character, it’s usually safe to remove it.
+
+## Character design ideas and where to find inspiration.
+
+The best character design ideas usually come from observation, research and constraints rather than a blank page, which means you can go looking for character inspiration. Start from something real, then change one thing about it.
+
+Observation is the simplest source. Sketch the people you see on a bus or in a café, paying attention to posture, clothing and the way they carry their bags, and you’ll soon have a library of gestures to borrow from. Research works in the same way at a larger scale: museum collections, historical costume and old trade catalogues are full of shapes, patterns and objects that rarely appear in other people’s work.
+
+Constraints help when you feel stuck. Limit yourself to two colours, one prop or one base shape and see how many different characters you can make. Another classic exercise is to redesign a character from a traditional fairy tale for a new setting. Little Red Riding Hood could become a mountain rescue volunteer in a red jacket, with a rucksack on her back and a head torch clipped to her hood.
+
+Write each idea as one sentence that combines a role with a twist, such as a beekeeper who lives on a narrowboat, or a theatre usher who knows every play by heart. A sentence like this already suggests a costume, a posture and a setting. For more ideas to warm up with, browse our cartoon characters to draw for practice.
+
+## How to design a character, step by step.
+
+To design a character, write a short brief, sketch many small thumbnails, choose the strongest one and refine it until you can draw it from any angle. The process is the same whether you’re learning how to make a character for fun or how to create a character for a client.
+
+### Start with a brief and a personality.
+
+Before drawing anything, write down who the character is, what they want and where they’ll appear. A good brief fits on a sticky note: age, job, one personality trait, one flaw and the medium, such as a mobile game, a comic or an animated short. When you design a character for a story, familiar roles can help. Our overview of classic character archetypes shows how a type such as the mentor or the trickster can be given a look of its own. For a personal project, spend time on personality and backstory for an original character, because knowing their history gives you a reason for every design choice that follows.
+
+### Sketch thumbnails and test the design.
+
+Thumbnails are small, quick drawings, often no bigger than a postage stamp, that let you compare many directions in a few minutes. Draw at least a dozen, and vary the main shape, the proportions and the outline rather than the details. Then step back and pick the two or three that are easiest to recognise and closest to the brief. Show them to someone who hasn’t seen the brief and ask what kind of person each one seems to be. If their answers match what you intended, the design is working.
+
+### Refine the design and add colour.
+
+Redraw your chosen thumbnail bigger and settle the details: the costume, the hands, the face and the props. Keep only what supports the personality, then try two or three palettes before committing to one. Once the design feels final, draw it from the front, the side and the back, and add a few expressions, so that you or anyone else can draw it again without guessing. Artists collect these drawings into model sheets and turnarounds.
+
+## Character design for animation, games and comics.
+
+Character design changes with the medium, because each one makes different demands on the drawing. Animation needs designs that move well, games need designs that work from many angles and at small sizes, and comics need designs that can be drawn quickly, panel after panel.
+
+### 2D and 3D character design.
+
+2D character design produces flat drawings, which are used directly in hand-drawn and digital animation, comics and illustration. In 3D character design, the drawings become the blueprint for a model built in 3D software, so the designer has to think about volume and about how the character looks from every side. In animation character design, both approaches favour clear shapes and limited detail, because every detail has to be redrawn in each frame in 2D, or modelled and rigged in 3D.
+
+### Designing characters for games.
+
+Game character design has to work at very different scales, from a close-up in a cutscene to a figure a few millimetres tall on a phone screen. A clear outline and one bold colour help players recognise a character instantly in the middle of the action. Games also add practical constraints, such as outfits that can be swapped, or a choice of playable characters that must look different from one another.
+
+### Characters for comics and brands.
+
+Comic artists may draw the same character hundreds of times, so they favour designs that are quick to draw and easy to recognise in any panel, from a close-up to a crowd scene. This matters even more in long stories told in the graphic novel format. Brand characters face a different test: they have to work on packaging, on screen and as a costume at an event, which is why many mascot ideas for brands, schools and teams start from one simple shape. Anime and manga characters follow conventions of their own, and our guide to the anime and manga design process walks through them step by step.
+
+# Develop your character designs with Adobe Firefly.
+
+Every design comes down to a few choices: which concept to pursue, which thumbnail to develop and what kind of world the character lives in. Adobe Firefly can give you visual options to compare at each of those points, so that you decide with more than one idea in front of you.
+
+## Draft early concepts for a game or an animated short.
+
+Studios explore a character visually long before anyone commits to a final design. The Firefly AI character generator works well at that early stage of a game or animation project. In your prompt, describe an original character and give it a genre and a look, such as the narrowboat beekeeper as a science fiction pilot or as a figure from a storybook. Then compare how each direction changes the costume and the mood. Show the strongest directions to a tutor, a client or your team for feedback, so the detailed design work goes into the right one.
+
+## Choose which thumbnail to develop.
+
+When two or three thumbnails all look promising, seeing a more finished version of each one can help you decide. Upload one thumbnail to Sketch to Image and generate a version of it, then repeat with the next. Each version is built on the structure of your drawing, with more detail, lighting and colour on top. Compare the results, then go back to your pencil and develop the thumbnail whose shapes still work once they’re finished.
+
+## Set the art direction of your character’s world.
+
+A character always belongs somewhere, and the look of that place changes how the design comes across. With Firefly Generative Match, choose an image from the Reference Gallery whose colours, textures and brush strokes suit the world you have in mind. Then describe a place from that world in your prompt, such as the canal where the beekeeper moors her boat. Use the Style Strength slider to decide how much of the reference comes through. You can then pitch a visual direction for that world before you design the rest of the cast.
+
+style
+
+l spacing bottom
+
+## Character design jobs and careers.
+
+You’ll find character design jobs in animation, games, publishing and advertising, either at a studio or as a freelancer. Most roles ask for a strong portfolio rather than a specific qualification.
+
+In a studio, the work is often split between several specialised roles. Four of them involve designing characters, each in a different way:
+
+Role
+
+What the job involves
+
+Where the work is
+
+Character designer
+
+Creates the final look of characters from a brief: shapes, costume, colour and expressions, plus the reference drawings the team works from.
+
+Animation and games studios, publishers, agencies, freelance work
+
+Concept artist
+
+Explores many early ideas for characters, creatures and settings before a direction is chosen.
+
+Games, film and TV studios
+
+3D character artist
+
+Builds the approved design as a 3D model, ready to be rigged and animated.
+
+Games, animation and visual effects studios
+
+Illustrator
+
+Draws characters as finished images for books, magazines, packaging and advertising.
+
+Publishers, agencies, freelance work
+
+style
+
+Grid width 8, m spacing bottom
+
+Many character designers start out in a neighbouring role, such as illustration or concept art, and move into design as their portfolio grows. In the UK, many character designers combine studio contracts with freelance work. A character design course can help with specific skills, but it doesn’t replace a portfolio of original characters you’ve designed yourself.
+
+## Questions? We have answers.
+
+What is the 70/30 rule in character design?
+
+The 70/30 rule says to keep about 70 per cent of a design simple and calm, and to concentrate the detail in the remaining 30 per cent. Artists explain it in slightly different ways, but this is the most common version. The contrast guides the eye to the areas that matter most, usually the face and one signature detail. It’s a guideline rather than a fixed standard, so treat the numbers as a balance to aim for.
+
+How do I get started with character design?
+
+Start by drawing a little every day, from life and from your imagination. Then pick a simple brief, such as a chef or a gardener, and design several versions, making each one clearly different from the last. Study why the characters you admire work rather than copying their style. A few original designs, with the sketches behind them, will teach you more than a sketchbook full of copies.
+
+What qualifications do I need to be a character designer?
+
+You don’t need a specific qualification to become a character designer, although many designers have a degree in illustration, animation or games art. Studios mainly judge your portfolio: original characters, the thumbnails and thinking behind them, and finished reference drawings. Drawing fundamentals, such as anatomy, perspective and colour, matter as much as any certificate.
+
+Can you give me an example of character design?
+
+Take a beekeeper who lives on a narrowboat. Her design could start from a long, low body shape that echoes the boat, with a wide-brimmed hat and veil as her signature detail. A palette of honey yellow, canal green and a small red accent on her boots makes her easy to spot, while patched overalls and a bee smoker in her hand hint at years of practical work. Each choice tells the viewer something about who she is.
+
+style
+
+xl spacing
+
+## You may also like.
+
+### Character design sheets
+
+Model sheets, expression sheets and templates for consistent characters.
+
+Read now
+
+### OC ideas
+
+How to create an original character, from design to backstory.
+
+Read now
+
+### Character concept art
+
+How concept artists explore characters for games, film and illustration.
+
+Read now
+
+### Character archetypes
+
+Classic character types and how to give each one a visual identity.
+
+Read now
+
+style
+
+xl spacing bottom, four up
+
+background
+
+#F8F8F8

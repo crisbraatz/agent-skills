@@ -1,0 +1,209 @@
+- Home
+
+- Adobe Firefly
+
+con-block-row-bgcolor
+
+#01122C
+
+CHARACTER DESIGN
+
+# Character design sheet templates and reference sheets.
+
+Animators, comic artists and game studios rely on the same kind of page to keep a character consistent from one drawing to the next. This guide shows what that page includes and how to set out your own, with a template to start from.
+
+Explore Adobe Firefly | Explore Adobe Firefly
+
+## What is a character design sheet?
+
+A character design sheet is a single reference page that records how one character is drawn: its views from the front, side and back, its usual expressions and poses, its colours and its key details. Its job is to make sure that anyone who draws the character gets it right every time, whether that’s you in six months or a team of artists working on the same project.
+
+In animation, comics and video games, these pages are usually called model sheets. A drawing that matches the sheet is said to be on model, and one where the head has grown, the costume has changed or a detail has gone missing is off-model. The longer a project runs and the more artists work on it, the more the sheet matters.
+
+You don’t need a studio to benefit from one. Illustrators, webcomic artists and people who draw their own original characters make character design sheets too, and drawing one often shows up the parts of a design you haven’t settled yet. If you’re new to the subject, start with the basics of character design.
+
+### Model sheet, reference sheet or character sheet?
+
+The three names overlap, and the difference is mostly about who uses them. Model sheet is the studio term, common in animation and games, and a character model sheet usually means the full set of drawings a production works from. Reference sheet, or character reference sheet, is the name you’ll meet among illustrators and in online communities, where artists share a sheet so others can draw their character, for example when they commission artwork or work on a collaboration.
+
+Character sheet is the broadest of the three. A visual character sheet template lays out drawings like the ones in this guide, but writers also use character sheets as written profiles, with a character’s age, history, habits and goals set out in words. Tabletop role-playing games use them to record a character’s abilities. A written profile is a useful companion to a design sheet rather than a substitute for it. For help with that side of the work, see our guide to building an original character’s personality and history.
+
+## What does a character design sheet include?
+
+A complete character design sheet includes a turnaround, a height and proportion line-up, an expression sheet, a set of poses, a colour palette and callouts for important details. Many also add a shape breakdown. You’ll rarely need every part on one page, but each one answers a different question for the person who draws the character next.
+
+These are the seven parts you’ll meet most often:
+
+- Turnaround. The character drawn in the same standing pose from the front, in three-quarter view, from the side and from the back, so that every angle matches.
+
+- Height and proportion line-up. Horizontal guidelines that mark the top of the head, the shoulders, the waist, the knees and the feet, often with other members of the cast alongside for scale.
+
+- Expression sheet. A grid of heads showing the character’s range of feelings, all drawn at the same size and angle.
+
+- Pose sheet. A few full-body drawings in action, showing how the character moves, stands and gestures.
+
+- Colour palette. Flat swatches for skin, fur or feathers, hair, clothing and accessories, with a colour code for each if the sheet will be used digitally.
+
+- Callouts. Close-ups of details that are easy to get wrong, such as a pattern, a badge, a prop or the way a hat is folded.
+
+- Shape breakdown. The character reduced to the few simple shapes it is built from, which keeps proportions steady when the character is drawn quickly.
+
+Which parts you include depends on what the sheet is for. An animation sheet needs the full turnaround and a pose sheet, because the character will be drawn in motion from every angle. A comic or webcomic artist leans on the expression sheet and the callouts, since faces and small details come back in every panel. For a commission or a personal original character, one page with a front and back view, three or four expressions and the colour palette is usually enough.
+
+## How to make a character design sheet, step by step.
+
+Making a character design sheet is mostly about working in the right order: settle the design first, lock in the proportions next, then add everything that depends on them.
+
+### Start from a finished design and a character moodboard.
+
+A sheet isn’t the place to try out ideas. Wait until you have one design you’re happy with, drawn at least once from the front, then use the sheet to pin it down. Exploring several directions happens at an earlier stage, and our guide on how concept artists explore a character covers it in detail.
+
+Alongside that design, gather a character moodboard: a page of images that shows the character’s world, materials and mood. For a heron who runs a seaside ice-cream kiosk, that could mean photos of real herons for the long neck and stiff walk, striped awnings, a paper hat, a faded blue-and-white apron and beach scenes in late-afternoon colours. When a question comes up halfway through the sheet, such as how the apron hangs from the side, the moodboard usually has the answer.
+
+### Draw the turnaround.
+
+The turnaround, or character turnaround, is the core of a character model sheet. Draw the front view first, in a relaxed standing pose with the wings or arms held slightly away from the body. Then rule horizontal guidelines across the page at the key points: the top of the head, the eyes, the chin, the shoulders, the waist, the knees and the feet. Draw the side and back views on the same guidelines, and every feature will line up.
+
+The three-quarter view is the hardest, because everything turns at once. Draw it last, using the guidelines and the front and side views to place each feature. The heron’s beak, for instance, has to keep its length in every view, even though it looks shorter when it points partly towards you.
+
+The line-up follows the character’s own build, not a standard figure. On a female character model sheet, the guidelines record her own height, the width of her shoulders and hips and the length of her legs, whether she’s tall and wiry or short and sturdy. A male character model sheet works in the same way, with the lines set by his build rather than by a stock body. If the character belongs to a cast, draw the others beside them on the same guidelines so you can compare their heights accurately.
+
+### Build the expression sheet.
+
+A character expression sheet shows how the face changes while the character stays recognisable. Start with a neutral face, then the expression the character wears most often, which may not be a smile: the heron’s usual look might be mild impatience with anyone who asks for a free sample. Add the strongest feelings the story needs and one expression only this character would make.
+
+Draw every head at the same size and from the same angle, so that only the expression changes. Decide which features never change, such as the spacing of the eyes or the shape of a crest of feathers, and keep them fixed in every drawing. A finished expression sheet also helps when you plan a sticker set of your character, where each sticker shows one clear feeling.
+
+### Add poses, colours and callouts.
+
+A pose sheet shows the character in action rather than standing to attention. Choose three or four poses that come from the character’s daily life: the heron scooping ice cream, leaning on the counter, wading in the shallows after closing time. Poses reveal problems a turnaround hides, such as an apron that would tangle around long legs.
+
+Add the colour palette as flat swatches, one for each area of colour, with highlight and shadow tones beside them if you plan to use them. Finish with callouts: small close-ups, each with a short label, for the details another artist might miss, such as the number of stripes on the apron or the fold of the paper hat.
+
+## Test your design and gather references with Adobe Firefly.
+
+Drawing the sheet itself is down to you. Two Firefly tools can help with the material behind it, by showing your character in situations you haven’t drawn yet and by gathering your references on one board.
+
+### See whether your design holds up in a new setting.
+
+A design that works standing still can lose its character the moment it climbs a ladder or serves a queue on a hot afternoon. In Firefly’s AI character generator, describe your character in a prompt, such as the heron in her striped apron and paper hat, or upload a drawing of her as a reference image. Then set her in scenes from her story: wiping down the counter at closing time, or chasing her hat along the promenade on a windy day. Firefly lets you generate variations of a character in new situations and settings while keeping the style consistent, so you can see how the design works away from a neutral pose. As you look through the scenes, list the details that make her recognisable at a glance, because those are the ones your callouts need to cover.
+
+### Pin your character moodboard to one canvas.
+
+References are easier to use when they sit side by side rather than in separate folders. In Firefly Boards, import your own sketches or search Adobe Stock for photos of herons, striped awnings and seaside kiosks. When no reference shows quite what you have in mind, generate an image from the prompt bar. Add colour swatches for the palette and a text label above each group of images, such as costume, setting or mood. You can then share the board with anyone who will draw the character after you, so the sheet and its references stay together.
+
+style
+
+l spacing bottom
+
+## Shape language on a character design sheet.
+
+Shape language in character design means using simple shapes to give a character its look and personality, and on a character design sheet it becomes a rule that keeps every drawing consistent. A shape breakdown, drawn as flat shapes beside the turnaround, shows the few forms the character is built from and how big each one is compared with the others.
+
+Character shape language works best when the shapes vary in size. A design built from one large shape, a few medium ones and several small details is easier to recognise than one made of shapes that are all alike. The heron is a long, narrow body balanced on two thin legs, with a sharp beak as the main small shape and the paper hat as the one rounded form on an otherwise angular figure.
+
+The sheet should also show where the main shape repeats. If a character is built on long, narrow forms, they can be echoed in the costume and the props, from the stripes on the apron to the scoop at the counter. Keep the shapes the same in every view of the turnaround: a beak that turns blunt in the side view makes the character harder to draw the same way twice. Our list of cartoon characters to draw also explains the personality of basic shapes.
+
+## Character design sheet templates.
+
+A character design sheet template is a page layout that tells you where each part of the sheet goes, so that you can concentrate on the drawing. Any character design template, whether you draw it on paper or set it up as a layer in your drawing app, can be reused for every new character.
+
+One A3 landscape page holds a complete sheet when it’s divided like this:
+
+Area of the page
+
+What to draw
+
+Tip
+
+Top band, full width
+
+Turnaround: front, three-quarter, side and back
+
+Rule the height guidelines across the whole band before you draw.
+
+Middle band, left
+
+Expression sheet in two rows of three or four heads
+
+Start each head as a light circle of the same size.
+
+Middle band, right
+
+Pose sheet with three or four action poses
+
+Leave space around each pose so that limbs and props don’t overlap.
+
+Bottom band, left
+
+Colour palette
+
+One swatch per area of colour, with its highlight and shadow beside it.
+
+Bottom band, right
+
+Callouts and shape breakdown
+
+Keep each close-up in a small box with a short label.
+
+style
+
+Grid width 8, xl spacing bottom,
+
+A blank character sheet template like this is different from a character drawing template, which gives you a ready-made body to draw over. Bases like these can help when you practise poses, but a sheet built on someone else’s figure takes on their proportions. For your own characters, draw the guidelines from your design and add extra rows when you’re drawing a whole cast.
+
+## Questions? We have answers.
+
+### What are character turnarounds called?
+
+Character turnarounds are also called turnaround sheets, and in animation, drawing one character from several angles is known as model rotation. They usually show the front, three-quarter, side and back views on shared guidelines, and they form the core of a model sheet.
+
+### What are the seven common facial expressions?
+
+The seven expressions most often cited are anger, contempt, disgust, enjoyment, fear, sadness and surprise, the universal emotions described by the psychologist Paul Ekman. They make a useful base for a character’s range, but most characters also need subtler or mixed feelings, such as embarrassment or boredom, to feel like individuals.
+
+### What is an OC reference sheet?
+
+An OC reference sheet is a character design sheet for an original character (OC), often shared in online communities. It usually shows the character from the front and the back, with a few expressions, the colour palette and notes on key details, so that friends or commissioned artists can draw the character accurately.
+
+### Can AI help you make a character design sheet?
+
+AI is most useful for the material around the sheet rather than the sheet itself. Adobe Firefly can help you gather references on a board and see your character in new situations once the design is settled. You still draw the sheet yourself, because it records exact decisions about proportions, angles and details that will be repeated by hand.
+
+style
+
+xl spacing
+
+## You may also like.
+
+### What is character design?
+
+A beginner’s guide to designing characters people remember.
+
+Read now
+
+### OC ideas
+
+How to create an original character, from design to backstory.
+
+Read now
+
+### Character concept art
+
+How concept artists explore characters for games, film and illustration.
+
+Read now
+
+### Sticker ideas
+
+How to design your own character stickers.
+
+Read now
+
+style
+
+xl spacing bottom, four up
+
+background
+
+#F8F8F8
