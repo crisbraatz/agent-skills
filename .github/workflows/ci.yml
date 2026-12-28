@@ -1,0 +1,63 @@
+name: Catalog CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-catalog:
+    name: Validate all catalog skills
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7.0.1
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v10.4.2
+        with:
+          version: "0.14.0"
+
+      - name: Ensure pinned NVIDIA SkillSpector version
+        run: |
+          python3 skills/skill-architect/scripts/security_scan.py --ensure-deps
+
+      - name: Validate skill-architect self-integrity and statelessness
+        run: |
+          python3 skills/skill-architect/scripts/validate_skill.py --self skills/skill-architect
+
+      - name: Run automated test suites for all skills with tests/
+        run: |
+          set -euo pipefail
+          for skill_dir in skills/*; do
+            [ -d "$skill_dir" ] || continue
+            if [ -d "$skill_dir/tests" ]; then
+              echo "::group::Testing $skill_dir"
+              python3 -m unittest discover -s "$skill_dir/tests" -v
+              echo "::endgroup::"
+            fi
+          done
+
+      - name: Validate and security-scan all catalog skills
+        run: |
+          set -euo pipefail
+          for skill_dir in skills/*; do
+            [ -d "$skill_dir" ] || continue
+            name="$(basename "$skill_dir")"
+            if [ "$name" = "skill-architect" ]; then
+              continue
+            fi
+            echo "::group::Validating $skill_dir"
+            if [ -f "$skill_dir/manifest.json" ]; then
+              python3 skills/skill-architect/scripts/validate_skill.py "$skill_dir"
+            elif [ -f "$skill_dir/SKILL.md" ]; then
+              python3 skills/skill-architect/scripts/security_scan.py "$skill_dir"
+            else
+              echo "Skipping $skill_dir (no SKILL.md found)"
+            fi
+            echo "::endgroup::"
+          done

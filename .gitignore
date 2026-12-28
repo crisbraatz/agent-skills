@@ -1,0 +1,15 @@
+# Operating system metadata
+.DS_Store
+Thumbs.db
+
+# Python bytecode and test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+
+# Temporary and backup artifacts
+*.tmp
+*.bak
+*.swp
