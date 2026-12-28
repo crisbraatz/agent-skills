@@ -32,10 +32,11 @@ Domain-agnostic meta-skill for creating and updating unified, modular, selective
 5. **Stateless Generator & Strict Write Boundary**:
    - **Never** persist backups, caches, curated upstream copies, or generated-skill manifests inside `skill-architect/`. This directory holds only its own logic and automated tests.
    - Write **only** inside `<destination>/<skill-name>/` (and OS temporary directories cleaned up before finishing). **Never** modify external files (such as a parent repository's `README.md`, `.gitignore`, or agent symlinks) without explicit user permission.
-6. **AS IS Bundling for Curated Skills, Synthesis for Docs, & Strict Snapshot Separation**:
+6. **AS IS Bundling for Curated Skills, Synthesis for Docs, Mandatory Tests, & Strict Snapshot Separation**:
    - Store complete verbatim snapshots of approved skills (and clean main-content snapshots of approved web documentation) inside `<destination>/upstream/<source-id>/` for offline update diffing only.
    - Bundle curated skills **AS IS** (full or partial, including the scripts/assets invoked by selected blocks — never rewriting clean scripts!) into `<destination>/references/bundled/<source-id>/` via `scripts/bundle_skill.py` (`SKILL.md` placed as frontmatter-free `GUIDE.md`).
    - Synthesize **only** official documentation into `<destination>/references/<area>.md`.
+   - Every generated skill **must** include an automated English test suite under `<destination>/tests/test_*.py` (scaffolded with structural/integrity tests and expanded with tests for any custom helpers in `<destination>/scripts/`), verified passing via `PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s <destination>/tests -v` before completion.
    - Route everything selectively from `<destination>/SKILL.md` and **never** load or reference `upstream/` during normal execution.
 7. **Strict Reporting**:
    - **Create mode**: Report **only what stays**. Never mention analyzed-and-discarded candidates.

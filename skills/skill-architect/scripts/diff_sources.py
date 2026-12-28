@@ -23,7 +23,7 @@ from curation_common import compute_sha256, iter_relative_files, utc_now_iso  # 
 
 
 COMPLETE_REWRITE_SIMILARITY_THRESHOLD = 0.25
-ACTIVE_SUBDIRS = ("references", "scripts", "assets")
+ACTIVE_SUBDIRS = ("references", "scripts", "assets", "tests")
 
 
 def _read_text_safe(path: Path) -> str:

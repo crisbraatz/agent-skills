@@ -71,13 +71,14 @@ Trigger this phase **only** if `coverage_dropped` is `true`, if an updated sourc
    - **Write Boundary**: Never modify files outside `<dest>` without explicit user permission.
 3. **Clean Up**: Remove all OS temporary staging files (keep `/tmp/skill-architect-before-<uuid>.json` and `<temp-diff.json>` until Phase 5 completes, then delete them).
 
-## Phase 5: Validate & Emit Diff-Only Report
+## Phase 5: Validate, Test & Emit Diff-Only Report
 
-1. Validate the updated skill end-to-end:
+1. Update `<dest>/tests/test_*.py` if any custom scripts or domain behaviors changed, then run both the generated skill's automated test suite and the end-to-end validator:
    ```bash
+   PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s <dest>/tests -v
    python3 <skill-architect>/scripts/validate_skill.py <dest>
    ```
-   Fix any errors and re-run until exit code is `0`.
+   Fix any errors or test failures and re-run until both exit with code `0`.
 2. Generate the strict diff-only report payload (passing `--before-state` so changes across `SKILL.md`, `references/*`, and `scripts/*` are diffed automatically):
    ```bash
    python3 <skill-architect>/scripts/generate_report_skeleton.py update <dest> \

@@ -158,6 +158,31 @@ class TestScaffoldAndSeparation(unittest.TestCase):
             self.assertIn("Orphan script violation: 'scripts/unused_helper.py'", joined)
             self.assertIn("Invalid JSON syntax in 'assets/broken.json'", joined)
 
+    def test_validator_requires_automated_tests_in_generated_skill(self):
+        import shutil
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            skill_dir = scaffold_skill(
+                root,
+                "needs-tests",
+                "Verify that missing tests/ fails validation.",
+                areas=[{"id": "core", "title": "Core"}],
+            )
+            self.assertTrue((skill_dir / "tests" / "test_skill_integrity.py").is_file())
+
+            # Remove tests/ directory -> validator MUST fail
+            shutil.rmtree(skill_dir / "tests")
+            res_missing = validate_generated_skill(skill_dir, auto_install_scanner=False)
+            self.assertFalse(res_missing["valid"])
+            self.assertTrue(any("Missing required tests/ directory" in e for e in res_missing["errors"]))
+
+            # Create empty tests/ directory without test_*.py -> validator MUST still fail
+            (skill_dir / "tests").mkdir()
+            res_empty = validate_generated_skill(skill_dir, auto_install_scanner=False)
+            self.assertFalse(res_empty["valid"])
+            self.assertTrue(any("Missing required automated test files under tests/" in e for e in res_empty["errors"]))
+
 
 if __name__ == "__main__":
     unittest.main()

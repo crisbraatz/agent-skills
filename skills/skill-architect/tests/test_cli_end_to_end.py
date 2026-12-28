@@ -127,7 +127,15 @@ class TestCliEndToEnd(unittest.TestCase):
                 encoding="utf-8",
             )
 
-            # 6. Validate generated skill via CLI
+            # 6. Run the generated skill's own scaffolded unittest suite AND validate via CLI
+            r_gen_tests = subprocess.run(
+                [sys.executable, "-B", "-m", "unittest", "discover", "-s", str(skill_dir / "tests"), "-v"],
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+            self.assertEqual(r_gen_tests.returncode, 0, r_gen_tests.stdout + r_gen_tests.stderr)
+
             r_val = _run_cli("validate_skill.py", str(skill_dir))
             self.assertEqual(r_val.returncode, 0, r_val.stdout)
             self.assertTrue(json.loads(r_val.stdout)["valid"])
@@ -172,6 +180,14 @@ class TestCliEndToEnd(unittest.TestCase):
                 "Never read files under `upstream/` during normal execution.\n",
                 encoding="utf-8",
             )
+
+            r_gen_tests_after = subprocess.run(
+                [sys.executable, "-B", "-m", "unittest", "discover", "-s", str(skill_dir / "tests"), "-v"],
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+            self.assertEqual(r_gen_tests_after.returncode, 0, r_gen_tests_after.stdout + r_gen_tests_after.stderr)
 
             r_val_after = _run_cli("validate_skill.py", str(skill_dir))
             self.assertEqual(r_val_after.returncode, 0, r_val_after.stdout)

@@ -103,19 +103,21 @@ Present the **Curated Source Proposal** to the user in the **user's preferred la
 2. **For approved official documentation (`kind: "official_documentation"`) — synthesize into `<dest>/references/<area-id>.md`**:
    - Synthesize clean, imperative English modules for documentation-backed areas (deduplicating overlap and resolving conflicts in favor of normative Criterion 1/Criterion 4 specs).
    - Add custom scripts under `<dest>/scripts/` only when genuinely needed for a documentation-backed area (never rewrite clean scripts already bundled in `references/bundled/`).
-3. **Compose `<dest>/SKILL.md`**:
+3. **Compose `<dest>/SKILL.md` and Automated Tests (`<dest>/tests/`)**:
    - Keep `<dest>/SKILL.md` lean and include a crisp **Module Activation Matrix** selectively routing each task intent to either `references/bundled/<source-id>/GUIDE.md` (or the specific bundled block/module for partial AS IS) or `references/<area-id>.md`.
    - Document any required Tier 1 runtimes, system CLIs, or accounts as concise prerequisites in `<dest>/SKILL.md`.
    - Enforce **Complete Separation**: never link to or read from `upstream/` in `SKILL.md` or anywhere inside `references/`.
    - Ensure `active_modules` and `coverage_areas` in `<dest>/manifest.json` accurately map every covered area.
+   - Keep `<dest>/tests/test_skill_integrity.py` (created by `scaffold_skill.py`) up to date and add domain/helper unit tests under `<dest>/tests/test_*.py` for any custom scripts created in `<dest>/scripts/` (using Python 3.9+ stdlib `unittest` and `sys.dont_write_bytecode = True`).
 
-## Phase 5: Validate & Report
+## Phase 5: Validate, Test & Report
 
-1. Run the full deterministic validator (NVIDIA SkillSpector + policy pre-checks, checksum verification, curation proof & anti-boilerplate checks, separation enforcement, selective-loading & bundled AS IS hygiene checks, and English structure check):
+1. Run the generated skill's own automated test suite AND the full deterministic validator (NVIDIA SkillSpector + policy pre-checks, checksum verification, curation proof & anti-boilerplate checks, separation enforcement, selective-loading & bundled AS IS hygiene checks, mandatory `tests/` check, and English structure check):
    ```bash
+   PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s <dest>/tests -v
    python3 <skill-architect>/scripts/validate_skill.py <dest>
    ```
-   Fix every reported error and re-run until exit code is `0`.
+   Fix every reported error or failing test and re-run until both exit with code `0`.
 2. Generate the policy-filtered report payload:
    ```bash
    python3 <skill-architect>/scripts/generate_report_skeleton.py create <dest>
